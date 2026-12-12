@@ -11,29 +11,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Jost:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body class="locked">
-<div id="app" style="width: 100%; max-width: 430px; margin: 0 auto; position: relative; overflow: hidden; background: #F9F1EC; color: #4A1622; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 18px; line-height: 1.5">
-<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
-<defs>
-<filter id="trp" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"/><feDiffuseLighting surfaceScale="1.6" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="62"/></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.38  0 0 0 0 0.3  -1.4 0 0 0 1.32"/></filter>
-<filter id="trf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.55" numOctaves="2" seed="5"/><feColorMatrix type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 1.6 -0.95"/></filter>
-</defs>
-<rect width="100%" height="100%" filter="url(#trp)" opacity="0.55"/>
-<rect width="100%" height="100%" filter="url(#trf)" opacity="0.18"/>
-</svg>
-<div id="cover" class="cover" style="position: fixed; inset: 0; margin: 0 auto; width: 100%; max-width: 430px; height: 100dvh; z-index: 20; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #7E2236 0%, #5E1626 60%, #430C19 100%); display: flex; flex-direction: column; align-items: center; justify-content: center">
-<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
-<defs>
-<filter id="tch" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"/><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"/></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"/></filter>
-<filter id="tcs" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"/><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"/></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"/></filter>
-<filter id="tcv" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"/><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"/></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"/></filter>
-<filter id="tcg" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"/></filter>
-</defs>
-<rect width="100%" height="100%" filter="url(#tcv)" opacity="0.25"/>
-<rect width="100%" height="100%" filter="url(#tch)" opacity="0.18"/>
-<rect width="100%" height="100%" filter="url(#tcs)" opacity="0.42"/>
-<rect width="100%" height="100%" filter="url(#tcg)" opacity="0.25"/>
-</svg>
+<body class="locked loading">
+<div id="app" style="width: 100%; max-width: 430px; margin: 0 auto; position: relative; overflow: hidden; background: #F9F1EC url(tex-paper.jpg) 0 0 / 512px 512px; color: #4A1622; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 18px; line-height: 1.5">
+<div id="cover" class="cover" style="position: fixed; top: 0; right: 0; bottom: 0; left: 0; margin: 0 auto; width: 100%; max-width: 430px; height: 100vh; height: 100dvh; z-index: 20; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, rgba(140,40,62,.55) 0%, rgba(94,22,38,0) 60%, rgba(40,6,16,.5) 100%), #5E1626 url(tex-velvet.jpg) 0 0 / 512px 512px; display: flex; flex-direction: column; align-items: center; justify-content: center">
 <div class="pt" aria-hidden="true" style="left: 185px; background: #C9A55E; opacity: 0; animation-duration: 16.7s; animation-delay: 4.5s; width: 6px; height: 9px"></div><div class="pt" aria-hidden="true" style="left: 294px; background: #C9A55E; opacity: 0; animation-duration: 11.6s; animation-delay: 5.9s; width: 9px; height: 13px"></div><div class="pt" aria-hidden="true" style="left: 129px; background: #C9A55E; opacity: 0; animation-duration: 11.2s; animation-delay: 4.8s; width: 6px; height: 9px"></div><div class="pt" aria-hidden="true" style="left: 66px; background: #C9A55E; opacity: 0; animation-duration: 14.3s; animation-delay: 1.9s; width: 7px; height: 11px"></div><div class="pt" aria-hidden="true" style="left: 134px; background: #C9A55E; opacity: 0; animation-duration: 14.8s; animation-delay: 5.9s; width: 6px; height: 9px"></div><div class="pt" aria-hidden="true" style="left: 319px; background: #C9A55E; opacity: 0; animation-duration: 13.4s; animation-delay: 8.8s; width: 6px; height: 9px"></div><div class="pt" aria-hidden="true" style="left: 88px; background: #C9A55E; opacity: 0; animation-duration: 12.7s; animation-delay: 2.6s; width: 6px; height: 9px"></div>
 <div style="position: relative; width: 260px; height: 340px">
 <svg class="draw" width="170" height="177" viewBox="0 0 240 250" aria-hidden="true" style="position: absolute; top: -60px; right: -40px; transform: rotate(-90deg)"><g>

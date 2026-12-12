@@ -7,6 +7,18 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
 
+
+  /* ---------- 0. Mula animasi pembuka hanya bila halaman & font siap ---------- */
+  function startIntro() {
+    if (!document.body.classList.contains("loading")) return;
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { document.body.classList.remove("loading"); });
+    });
+  }
+  var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  window.addEventListener("load", function () { fontsReady.then(startIntro); });
+  setTimeout(startIntro, 4000); // jaga-jaga jika internet perlahan
+
   /* ---------- 1. Skrin pembuka ---------- */
   var cover = $("cover");
   var openBtn = $("openBtn");

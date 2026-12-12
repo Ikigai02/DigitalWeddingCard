@@ -18,7 +18,9 @@ a{color:inherit}a:hover{opacity:0.8}
 @keyframes dr{70%{fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
 .mono{transform-box:fill-box;transform-origin:center;animation:fu 1.4s cubic-bezier(.2,.7,.2,1) both}
 .c1{animation-delay:2.2s}.c2{animation-delay:2.5s}.c3{animation-delay:2.8s}.c4{animation-delay:3.1s}.c5{animation-delay:3.5s}
-@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+/* Telefon dengan "kurangkan animasi" / jimat bateri: kekalkan pudar & lukisan bunga, matikan pergerakan besar */
+@keyframes fadeonly{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.sway,.music-btn .ic-on{animation:none !important}.pt{display:none !important}.fu,.mono{animation-name:fadeonly !important}.cover.out{transform:none}}
 
 /* ---- Prototaip: tambahan ---- */
 html{scroll-behavior:smooth;background:#EFE3DC}
@@ -39,3 +41,8 @@ input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{
 @keyframes spin{to{transform:rotate(360deg)}}
 /* Ucapan baru muncul */
 .wish-new{animation:fu .8s ease both}
+
+/* ---- Telefon: tunggu halaman siap dimuat sebelum animasi pembuka bermula ---- */
+body.loading .cover *{animation-play-state:paused !important}
+/* Lapisan bunga yang dilukis — beri lapisan sendiri supaya telefon tak lukis semula semuanya */
+.cover .draw, .cover .mono, .sway{will-change:transform}
