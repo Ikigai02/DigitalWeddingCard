@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Dashboard Pengantin · Achoy &amp; Bobiah</title>
+<meta name="theme-color" content="#5E1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Jost:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.85}
+button:focus-visible,a:focus-visible{outline:2px solid #B08F5A;outline-offset:2px}
+html{background:#EFE3DC}
+#root>div{margin:0 auto;max-width:430px;width:100%!important;height:100dvh!important}
+</style>
+</head>
+<body>
+<!-- Reka bentuk dashboard. {{nama}} = nilai daripada dashboard.js -->
+<template id="tpl">
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #F9F1EC; color: #4A1622; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 17px; line-height: 1.45">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="dpp" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="1.6" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="62"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.38  0 0 0 0 0.3  -1.4 0 0 0 1.32"></feColorMatrix></filter>
+<filter id="dpf" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.55" numOctaves="2" seed="5"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 0.6  0 0 0 0 0.42  0 0 0 0 0.32  0 0 0 1.6 -0.95"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#dpp)" opacity="0.55"></rect>
+<rect width="100%" height="100%" filter="url(#dpf)" opacity="0.18"></rect>
+</svg>
+<sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
+<div style="position: relative; height: 250px; box-sizing: border-box; padding: 22px 22px 0; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #7E2236 0%, #5E1626 65%, #4A1120 100%); color: #FBF3EC">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="dhh" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="dhs" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="dhv" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="dhg" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#dhv)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#dhh)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#dhs)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#dhg)" opacity="0.25"></rect>
+</svg>
+<div style="position: relative; display: flex; justify-content: space-between; align-items: center">
+<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 26px; color: #E3C78A">A&amp;B</span>
+<a href="index.html" style="height: 36px; padding: 0 14px; border: 1px solid rgba(227,199,138,0.6); border-radius: 18px; display: flex; align-items: center; gap: 6px; text-decoration: none; color: #FBF3EC; font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.08em"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>Lihat kad</a>
+</div>
+<p style="position: relative; margin: 26px 0 0; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.24em; color: #E3C78A">DASHBOARD PENGANTIN</p>
+<h1 style="position: relative; margin: 6px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.05">Achoy <span style="font-style: italic; color: #E3C78A">&amp;</span> Bobiah</h1>
+<p style="position: relative; margin: 8px 0 0; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.04em; color: #F1DCCB">{{countdown}} · Ahad, 10 Oktober 2027</p>
+</div>
+<div style="position: relative; margin-top: -40px; padding: 0 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<button type="button" onClick="{{goRsvp}}" style="position: relative; text-align: left; padding: 14px 14px 12px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font-family: inherit">
+<span style="width: 34px; height: 34px; border-radius: 17px; background: #F1DEDD; color: #6B1A2C; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"></rect><path d="M3.5 6l8.5 7 8.5-7"></path></svg></span>
+<span style="margin-top: 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1; color: #6B1A2C">{{nRsvp}}</span>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #86434F">Jumlah RSVP</span>
+<span style="margin-top: 4px; font-size: 14px; line-height: 1.3; color: #7E5F26">{{subRsvp}}</span>
+<span style="position: absolute; top: 16px; right: 12px; color: #86434F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
+</button>
+<button type="button" onClick="{{goPax}}" style="position: relative; text-align: left; padding: 14px 14px 12px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font-family: inherit">
+<span style="width: 34px; height: 34px; border-radius: 17px; background: #F1DEDD; color: #6B1A2C; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M16 14.2c2.9.3 5 2.6 5 5.8"></path></svg></span>
+<span style="margin-top: 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1; color: #6B1A2C">{{nPax}}</span>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #86434F">Jumlah Pax</span>
+<span style="margin-top: 4px; font-size: 14px; line-height: 1.3; color: #7E5F26">{{subPax}}</span>
+<span style="position: absolute; top: 16px; right: 12px; color: #86434F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
+</button>
+<button type="button" onClick="{{goWish}}" style="position: relative; text-align: left; padding: 14px 14px 12px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font-family: inherit">
+<span style="width: 34px; height: 34px; border-radius: 17px; background: #F1DEDD; color: #6B1A2C; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg></span>
+<span style="margin-top: 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1; color: #6B1A2C">{{nWish}}</span>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #86434F">Ucapan</span>
+<span style="margin-top: 4px; font-size: 14px; line-height: 1.3; color: #7E5F26">{{subWish}}</span>
+<span style="position: absolute; top: 16px; right: 12px; color: #86434F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
+</button>
+<button type="button" onClick="{{goPhoto}}" style="position: relative; text-align: left; padding: 14px 14px 12px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; font-family: inherit">
+<span style="width: 34px; height: 34px; border-radius: 17px; background: #F1DEDD; color: #6B1A2C; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"></rect><circle cx="8.5" cy="9.5" r="1.8"></circle><path d="M21 16l-5-5-8 8"></path></svg></span>
+<span style="margin-top: 8px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 42px; line-height: 1; color: #6B1A2C">{{nPhoto}}</span>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: #86434F">Gambar</span>
+<span style="margin-top: 4px; font-size: 14px; line-height: 1.3; color: #7E5F26">{{subPhoto}}</span>
+<span style="position: absolute; top: 16px; right: 12px; color: #86434F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
+</button>
+</div>
+<div style="position: relative; padding: 24px 22px 0">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #86434F">KEHADIRAN</span><span style="font-size: 15px; color: #4A1622">{{hadirPct}} sudi hadir</span></div>
+<div style="margin-top: 8px; height: 8px; border-radius: 4px; background: #E9D3B0; overflow: hidden"><div style="height: 100%; width: {{hadirPct}}; background: #6B1A2C; border-radius: 4px"></div></div>
+<div style="margin-top: 6px; display: flex; justify-content: space-between; font-size: 14px; color: #7E5F26"><span>Hadir {{nHadir}}</span><span>Tidak hadir {{nTidak}}</span></div>
+<p style="margin: 20px 0 4px; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #86434F">RSVP TERKINI</p>
+<sc-for list="{{latest}}" as="r" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #E8D3CF">
+<span style="flex: none; width: 34px; height: 34px; border-radius: 17px; background: #F1DEDD; color: #6B1A2C; display: flex; align-items: center; justify-content: center; font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.04em">{{r.ini}}</span>
+<div style="flex: 1; min-width: 0"><div style="font-size: 17px; line-height: 1.2; color: #4A1622">{{r.name}}</div><div style="font-family: 'Jost', sans-serif; font-size: 11px; color: #86434F">{{r.when}}</div></div>
+<span style="font-size: 15px; color: #6B1A2C">{{r.paxText}}</span>
+</div>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isRsvp}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; height: 128px; box-sizing: border-box; padding: 18px 20px 0; overflow: hidden; background: radial-gradient(ellipse at 50% 20%, #7E2236 0%, #5E1626 70%, #4A1120 100%); color: #FBF3EC">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r1h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r1s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r1v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r1g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r1v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r1h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r1s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r1g)" opacity="0.25"></rect>
+</svg>
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r1h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r1s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r1v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r1g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r1v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r1h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r1s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r1g)" opacity="0.25"></rect>
+</svg>
+<div style="position: relative; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Kembali" onClick="{{back}}" style="flex: none; width: 44px; height: 44px; border-radius: 22px; border: 1px solid rgba(227,199,138,0.6); background: transparent; color: #FBF3EC; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.22em; color: #E3C78A">DASHBOARD PENGANTIN</span>
+</div>
+<h2 style="position: relative; margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">Senarai RSVP</h2>
+<p style="position: relative; margin: 2px 0 0; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.06em; color: #E3C78A">{{nRsvp}} respons · {{nPax}} pax hadir</p>
+</div>
+<div style="position: absolute; top: 128px; left: 0; right: 0; bottom: 0; overflow-y: auto; padding: 18px 20px 96px; box-sizing: border-box">
+<div style="display: flex; gap: 8px">
+<sc-for list="{{filters}}" as="f" hint-placeholder-count="3">
+<button type="button" onClick="{{f.pick}}" style="height: 36px; padding: 0 14px; border-radius: 18px; border: 1px solid {{f.bd}}; background: {{f.bg}}; color: {{f.fg}}; font-family: 'Jost', sans-serif; font-size: 12px; cursor: pointer">{{f.label}}</button>
+</sc-for>
+</div>
+<div style="margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr) 64px; padding: 0 0 6px; border-bottom: 1px solid #E5CFA6; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.18em; color: #86434F"><span>NAMA / TELEFON</span><span style="text-align: right">PAX</span></div>
+<sc-for list="{{rsvpList}}" as="r" hint-placeholder-count="6">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) 64px; align-items: center; padding: 11px 0; border-bottom: 1px solid #E8D3CF">
+<div style="min-width: 0"><div style="font-size: 18px; line-height: 1.2; color: #4A1622">{{r.name}}</div><a href="{{r.tel}}" style="font-family: 'Jost', sans-serif; font-size: 12px; color: #86434F">{{r.phone}}</a></div>
+<sc-if value="{{r.hadir}}" hint-placeholder-val="{{ true }}"><span style="justify-self: end; min-width: 44px; height: 30px; padding: 0 10px; box-sizing: border-box; border-radius: 15px; background: #6B1A2C; color: #FBF3EC; display: flex; align-items: center; justify-content: center; font-size: 16px">{{r.pax}}</span></sc-if>
+<sc-if value="{{r.tidak}}" hint-placeholder-val="{{ false }}"><span style="justify-self: end; height: 30px; padding: 0 10px; border-radius: 15px; background: #EFE4DA; color: #86434F; display: flex; align-items: center; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.06em">TIDAK</span></sc-if>
+</div>
+</sc-for>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 20px; background: linear-gradient(to top, #F9F1EC 70%, rgba(249,241,236,0))">
+<button type="button" onClick="{{exportCsv}}" style="width: 100%; height: 50px; border: 0; border-radius: 25px; background: #6B1A2C; color: #FBF3EC; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>MUAT TURUN SENARAI (EXCEL)</button>
+</div>
+</sc-if>
+<sc-if value="{{isPax}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; height: 128px; box-sizing: border-box; padding: 18px 20px 0; overflow: hidden; background: radial-gradient(ellipse at 50% 20%, #7E2236 0%, #5E1626 70%, #4A1120 100%); color: #FBF3EC">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r2h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r2s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r2v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r2g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r2v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r2h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r2s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r2g)" opacity="0.25"></rect>
+</svg>
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r2h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r2s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r2v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r2g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r2v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r2h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r2s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r2g)" opacity="0.25"></rect>
+</svg>
+<div style="position: relative; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Kembali" onClick="{{back}}" style="flex: none; width: 44px; height: 44px; border-radius: 22px; border: 1px solid rgba(227,199,138,0.6); background: transparent; color: #FBF3EC; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.22em; color: #E3C78A">DASHBOARD PENGANTIN</span>
+</div>
+<h2 style="position: relative; margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">Jumlah Pax</h2>
+<p style="position: relative; margin: 2px 0 0; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.06em; color: #E3C78A">Jangkaan tetamu pada hari majlis</p>
+</div>
+<div style="position: absolute; top: 128px; left: 0; right: 0; bottom: 0; overflow-y: auto; padding: 18px 20px 96px; box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="padding: 16px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 48px; line-height: 1; color: #6B1A2C">{{nPax}}</div><div style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.16em; color: #86434F">TETAMU HADIR</div></div>
+<div style="padding: 16px; background: #6B1A2C; border-radius: 14px; color: #FBF3EC"><div style="font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 48px; line-height: 1">{{tables}}</div><div style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.16em; color: #E3C78A">ANGGARAN MEJA</div></div>
+</div>
+<p style="margin: 8px 0 0; font-size: 14px; color: #7E5F26">Dikira 10 orang semeja. Purata {{avgPax}} orang setiap RSVP yang hadir.</p>
+<p style="margin: 22px 0 8px; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #86434F">SAIZ KUMPULAN</p>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 64px minmax(0, 1fr) 54px; align-items: center; gap: 10px; padding: 6px 0">
+<span style="font-size: 16px; color: #4A1622">{{g.label}}</span>
+<div style="height: 10px; border-radius: 5px; background: #EFE4DA; overflow: hidden"><div style="height: 100%; width: {{g.w}}; background: #6B1A2C; border-radius: 5px"></div></div>
+<span style="text-align: right; font-family: 'Jost', sans-serif; font-size: 12px; color: #86434F">{{g.n}} RSVP</span>
+</div>
+</sc-for>
+<p style="margin: 22px 0 4px; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.2em; color: #86434F">KUMPULAN TERBESAR</p>
+<sc-for list="{{topGroups}}" as="r" hint-placeholder-count="3">
+<div style="display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E8D3CF">
+<span style="flex: none; width: 26px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; color: #B08F5A">{{r.rank}}</span>
+<div style="flex: 1; min-width: 0"><div style="font-size: 18px; line-height: 1.2; color: #4A1622">{{r.name}}</div><div style="font-family: 'Jost', sans-serif; font-size: 12px; color: #86434F">{{r.phone}}</div></div>
+<span style="font-size: 16px; color: #6B1A2C">{{r.paxText}}</span>
+</div>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{isWish}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; height: 128px; box-sizing: border-box; padding: 18px 20px 0; overflow: hidden; background: radial-gradient(ellipse at 50% 20%, #7E2236 0%, #5E1626 70%, #4A1120 100%); color: #FBF3EC">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r3h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r3s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r3v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r3g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r3v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r3h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r3s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r3g)" opacity="0.25"></rect>
+</svg>
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r3h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r3s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r3v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r3g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r3v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r3h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r3s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r3g)" opacity="0.25"></rect>
+</svg>
+<div style="position: relative; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Kembali" onClick="{{back}}" style="flex: none; width: 44px; height: 44px; border-radius: 22px; border: 1px solid rgba(227,199,138,0.6); background: transparent; color: #FBF3EC; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.22em; color: #E3C78A">DASHBOARD PENGANTIN</span>
+</div>
+<h2 style="position: relative; margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">Ucapan &amp; Doa</h2>
+<p style="position: relative; margin: 2px 0 0; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.06em; color: #E3C78A">{{nWish}} ucapan daripada tetamu</p>
+</div>
+<div style="position: absolute; top: 128px; left: 0; right: 0; bottom: 0; overflow-y: auto; padding: 18px 20px 96px; box-sizing: border-box">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{wishes}}" as="w" hint-placeholder-count="4">
+<div style="position: relative; padding: 16px 16px 14px; background: #FFFCF8; border: 1px solid #E5CFA6; border-radius: 14px">
+<span aria-hidden="true" style="position: absolute; top: 2px; right: 14px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 54px; line-height: 1; color: #E9D3B0">”</span>
+<p style="position: relative; margin: 0; font-style: italic; font-size: 18px; line-height: 1.45; color: #4A1622">{{w.text}}</p>
+<div style="margin-top: 10px; display: flex; justify-content: space-between; align-items: center"><span style="font-size: 15px; color: #6B1A2C">{{w.name}}</span><span style="font-family: 'Jost', sans-serif; font-size: 11px; color: #86434F">{{w.when}}</span></div>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 20px; background: linear-gradient(to top, #F9F1EC 70%, rgba(249,241,236,0))">
+<button type="button" onClick="{{exportWishes}}" style="width: 100%; height: 50px; border: 0; border-radius: 25px; background: #6B1A2C; color: #FBF3EC; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>SIMPAN SEMUA UCAPAN</button>
+</div>
+</sc-if>
+<sc-if value="{{isPhoto}}" hint-placeholder-val="{{ false }}">
+<div style="position: relative; height: 128px; box-sizing: border-box; padding: 18px 20px 0; overflow: hidden; background: radial-gradient(ellipse at 50% 20%, #7E2236 0%, #5E1626 70%, #4A1120 100%); color: #FBF3EC">
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r4h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r4s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r4v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r4g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r4v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r4h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r4s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r4g)" opacity="0.25"></rect>
+</svg>
+<svg aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;pointer-events:none">
+<defs>
+<filter id="r4h" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.88  0 0 0 0 0.86  2.2 0 0 0 -1.75"></feColorMatrix></filter>
+<filter id="r4s" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="5" seed="2"></feTurbulence><feDiffuseLighting surfaceScale="2.2" lighting-color="#FFFFFF"><feDistantLight azimuth="225" elevation="58"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.01  0 0 0 0 0.04  -2.2 0 0 0 1.6"></feColorMatrix></filter>
+<filter id="r4v" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007" numOctaves="4" seed="4"></feTurbulence><feDiffuseLighting surfaceScale="5" lighting-color="#FFFFFF"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.85  0 0 0 0 0.85  1.1 0 0 0 -0.75"></feColorMatrix></filter>
+<filter id="r4g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="9"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.86  0 0 0 0 0.6  0 0 0 2.2 -1.45"></feColorMatrix></filter>
+</defs>
+<rect width="100%" height="100%" filter="url(#r4v)" opacity="0.25"></rect>
+<rect width="100%" height="100%" filter="url(#r4h)" opacity="0.18"></rect>
+<rect width="100%" height="100%" filter="url(#r4s)" opacity="0.42"></rect>
+<rect width="100%" height="100%" filter="url(#r4g)" opacity="0.25"></rect>
+</svg>
+<div style="position: relative; display: flex; align-items: center; gap: 12px">
+<button type="button" aria-label="Kembali" onClick="{{back}}" style="flex: none; width: 44px; height: 44px; border-radius: 22px; border: 1px solid rgba(227,199,138,0.6); background: transparent; color: #FBF3EC; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<span style="font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.22em; color: #E3C78A">DASHBOARD PENGANTIN</span>
+</div>
+<h2 style="position: relative; margin: 10px 0 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">Gambar Tetamu</h2>
+<p style="position: relative; margin: 2px 0 0; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.06em; color: #E3C78A">{{nPhoto}} gambar daripada {{nUploaders}} tetamu</p>
+</div>
+<div style="position: absolute; top: 128px; left: 0; right: 0; bottom: 0; overflow-y: auto; padding: 18px 20px 96px; box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{photos}}" as="ph" hint-placeholder-count="9">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<div style="aspect-ratio: 3 / 4; border-radius: 10px; background: {{ph.bg}}; display: flex; align-items: flex-end; padding: 6px; box-sizing: border-box"><span style="font-family: 'Jost', sans-serif; font-size: 9px; letter-spacing: 0.08em; color: rgba(251,243,236,0.9)">{{ph.when}}</span></div>
+<span style="font-size: 13px; color: #86434F">{{ph.by}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 20px; background: linear-gradient(to top, #F9F1EC 70%, rgba(249,241,236,0))">
+<button type="button" onClick="{{photoNote}}" style="width: 100%; height: 50px; border: 0; border-radius: 25px; background: #6B1A2C; color: #FBF3EC; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.16em; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>MUAT TURUN SEMUA GAMBAR</button>
+</div>
+</sc-if>
+<sc-if value="{{toast}}"><div role="status" style="position: absolute; left: 20px; right: 20px; bottom: 86px; padding: 12px 16px; border-radius: 12px; background: #4A1622; color: #FBF3EC; font-family: 'Jost', sans-serif; font-size: 13px; line-height: 1.4; text-align: center; box-shadow: 0 6px 20px rgba(74,22,34,.3)">{{toast}}</div></sc-if>
+</div>
+</template>
+<div id="root"></div>
+<script src="store.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

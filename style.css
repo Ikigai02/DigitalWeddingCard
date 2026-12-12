@@ -1,0 +1,41 @@
+/* Kad Kahwin Ikhsan & Izzati — gaya & animasi */
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.8}
+@keyframes fu{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.fu{animation:fu 1.1s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}.d4{animation-delay:1.2s}.d5{animation-delay:1.5s}.d6{animation-delay:1.8s}
+@keyframes sw{from{transform:rotate(-2deg)}to{transform:rotate(2.5deg)}}
+.sway{animation:sw 5s ease-in-out infinite alternate;transform-origin:0 0}
+.sway.br{transform-origin:100% 100%;animation-duration:6s}
+@keyframes fall{0%{transform:translate(0,-30px) rotate(0);opacity:0}10%{opacity:.85}100%{transform:translate(70px,820px) rotate(340deg);opacity:0}}
+.pt{position:absolute;top:0;width:9px;height:13px;border-radius:10px 0 10px 0;animation:fall linear infinite;pointer-events:none;z-index:3}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.ln{transform-origin:left;animation:grow 1.6s ease both}
+@supports (animation-timeline: view()){.rv{animation:fu linear both;animation-timeline:view();animation-range:entry 0% entry 45%}.ln{animation:grow linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}
+.wait .fu{animation-play-state:paused}
+.cover{transition:opacity 1.1s ease,transform 1.3s ease}.cover.out{opacity:0;transform:scale(1.06);pointer-events:none}
+.draw path,.draw circle{stroke-dasharray:420;stroke-dashoffset:420;fill-opacity:0;animation:dr 2.8s .4s ease forwards}
+@keyframes dr{70%{fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
+.mono{transform-box:fill-box;transform-origin:center;animation:fu 1.4s cubic-bezier(.2,.7,.2,1) both}
+.c1{animation-delay:2.2s}.c2{animation-delay:2.5s}.c3{animation-delay:2.8s}.c4{animation-delay:3.1s}.c5{animation-delay:3.5s}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
+/* ---- Prototaip: tambahan ---- */
+html{scroll-behavior:smooth;background:#EFE3DC}
+body.locked{overflow:hidden}
+#app{min-height:100vh;box-shadow:0 0 40px rgba(74,22,34,0.12)}
+input,textarea,button{font:inherit}
+button{cursor:pointer}
+input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #B08F5A;outline-offset:2px}
+.cover.gone{display:none}
+
+/* Butang muzik terapung */
+.music-btn{position:fixed;z-index:30;top:14px;right:max(14px,calc(50% - 201px));width:44px;height:44px;border-radius:22px;border:1px solid rgba(176,143,90,.6);background:rgba(249,241,236,.9);color:#6B1A2C;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(74,22,34,.18);backdrop-filter:blur(6px)}
+.music-btn[hidden]{display:none}
+.music-btn .ic-off{display:none}
+.music-btn[aria-pressed="false"] .ic-on{display:none}
+.music-btn[aria-pressed="false"] .ic-off{display:block}
+.music-btn[aria-pressed="true"] .ic-on{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* Ucapan baru muncul */
+.wish-new{animation:fu .8s ease both}
