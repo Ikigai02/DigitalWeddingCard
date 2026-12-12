@@ -65,6 +65,7 @@ So a guest's RSVP shows on *their* phone's dashboard, not on yours yet.
 
 To collect everyone's RSVPs in one place, the next step is a backend
 (e.g. Supabase). Only two functions in `store.js` need to change:
+
 `addRsvp()` and `getRsvps()`.
 
 Guest photo upload also needs the backend — the dashboard's photo page
